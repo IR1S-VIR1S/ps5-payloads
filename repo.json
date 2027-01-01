@@ -98,6 +98,48 @@
       "author": "0xFlan",
       "details_url": "https://github.com/0xFlan/flan-saves",
       "source": "https://github.com/0xFlan/flan-saves/releases"
+    },
+    {
+      "id": "aniketos-hen",
+      "name": "AniketosHEN",
+      "filename": "AniketosHEN.elf",
+      "url": "https://github.com/xS3Cx/AniketosHEN/releases/download/v0.04w/AniketosHEN.elf",
+      "description": "Homebrew enabler (HEN) for PS5.",
+      "version": "v0.04w",
+      "last_update": "2026-12-19",
+      "category": "HEN",
+      "checksum": "61586d7ff0005891098e121d4668bf5f51586a9607a3e701939f14987d42a7b0",
+      "author": "xS3Cx",
+      "details_url": "https://github.com/xS3Cx/AniketosHEN",
+      "source": "https://github.com/xS3Cx/AniketosHEN/releases"
+    },
+    {
+      "id": "ps5-payload-manager",
+      "name": "PS5 Payload Manager",
+      "filename": "pldmgr_v0.6.7.elf",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.7/pldmgr_v0.6.7.elf",
+      "description": "Web dashboard for managing and autoloading payloads.",
+      "version": "v0.6.7",
+      "last_update": "2026-12-28",
+      "category": "Utility",
+      "checksum": "08a7d721f2f266f292cbb13d64d6b1e21f671b75e8d7c87b2cb098e9ccb844fb",
+      "author": "itsPLK",
+      "details_url": "https://github.com/itsPLK/ps5-payload-manager",
+      "source": "https://github.com/itsPLK/ps5-payload-manager/releases"
+    },
+    {
+      "id": "orbit-store",
+      "name": "Orbit Store",
+      "filename": "orbit_store.elf",
+      "url": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf",
+      "description": "PS5 game download store.",
+      "version": "v1.9.7",
+      "last_update": "2027-01-01",
+      "category": "Store",
+      "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
+      "author": "saawant12",
+      "details_url": "https://github.com/saawant12/orbit-store-ps5",
+      "source": "https://github.com/saawant12/orbit-store-ps5/releases"
     }
   ]
 }

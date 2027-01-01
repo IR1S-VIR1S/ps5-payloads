@@ -55,5 +55,31 @@
     "category": "Save Manager",
     "description": "PS5 save data tool.",
     "author": "0xFlan"
+  },
+  {
+    "id": "aniketos-hen",
+    "name": "AniketosHEN",
+    "repo": "xS3Cx/AniketosHEN",
+    "category": "HEN",
+    "description": "Homebrew enabler (HEN) for PS5.",
+    "author": "xS3Cx"
+  },
+  {
+    "id": "ps5-payload-manager",
+    "name": "PS5 Payload Manager",
+    "repo": "itsPLK/ps5-payload-manager",
+    "category": "Utility",
+    "description": "Web dashboard for managing and autoloading payloads.",
+    "author": "itsPLK",
+    "asset_regex": "^pldmgr_v.*\\.elf$"
+  },
+  {
+    "id": "orbit-store",
+    "name": "Orbit Store",
+    "repo": "saawant12/orbit-store-ps5",
+    "category": "Store",
+    "description": "PS5 game download store.",
+    "author": "saawant12",
+    "asset_regex": "^orbit_store\\.elf$"
   }
 ]
