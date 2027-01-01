@@ -47,5 +47,13 @@
     "category": "Kernel Exploit",
     "description": "Unified PS5 1.00-14.42 kstuff-ng-p2k build.",
     "author": "Pharaoh2k"
+  },
+  {
+    "id": "flan-saves",
+    "name": "Flan Saves",
+    "repo": "0xFlan/flan-saves",
+    "category": "Save Manager",
+    "description": "PS5 save data tool.",
+    "author": "0xFlan"
   }
 ]

@@ -84,6 +84,20 @@
       "author": "Pharaoh2k",
       "details_url": "https://github.com/Pharaoh2k/kstuff-ng-p2k",
       "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases"
+    },
+    {
+      "id": "flan-saves",
+      "name": "Flan Saves",
+      "filename": "flan-saves.elf",
+      "url": "https://github.com/0xFlan/flan-saves/releases/download/v1.7.1/flan-saves.elf",
+      "description": "PS5 save data tool.",
+      "version": "v1.7.1",
+      "last_update": "2026-12-31",
+      "category": "Save Manager",
+      "checksum": "436a1c8ec025ff66668fc2512f8cff5142eca97933bb2aa6a147fc7975c9229e",
+      "author": "0xFlan",
+      "details_url": "https://github.com/0xFlan/flan-saves",
+      "source": "https://github.com/0xFlan/flan-saves/releases"
     }
   ]
 }
