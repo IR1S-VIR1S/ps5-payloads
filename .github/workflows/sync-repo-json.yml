@@ -1,4 +1,4 @@
-name: Sync elnino repo.json
+name: Sync PS5 payloads repo.json
 on:
   workflow_dispatch: {}
   schedule:
@@ -11,39 +11,20 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    env:
-      GH_TOKEN: ${{ github.token }}
-      UPSTREAM: eymenhuda/elnino-autoloader
     steps:
       - uses: actions/checkout@v4
-      - name: Rebuild and commit repo.json from upstream latest release
+      - name: Rebuild repo.json from upstream latest releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/build_repo_json.py
+      - name: Commit if changed
         run: |
           set -euo pipefail
-          rel=$(gh api "repos/$UPSTREAM/releases/latest")
-          tag=$(jq -r '.tag_name' <<<"$rel")
-          published=$(jq -r '.published_at' <<<"$rel" | cut -dT -f1)
-          asset_url=$(jq -r '[.assets[]|select(.name|endswith(".elf"))][0].browser_download_url' <<<"$rel")
-          asset_name=$(jq -r '[.assets[]|select(.name|endswith(".elf"))][0].name' <<<"$rel")
-          [ "$asset_url" != "null" ] || { echo "no .elf asset in upstream latest"; exit 1; }
-          curl -sSL -o payload.elf "$asset_url"
-          sum=$(sha256sum payload.elf | cut -d' ' -f1)
-          rm -f payload.elf
-          jq -n --arg filename "$asset_name" --arg url "$asset_url" \
-                --arg version "$tag" --arg last_update "$published" \
-                --arg checksum "$sum" --arg source "https://github.com/$UPSTREAM/releases" '
-            { name:"elnino-autoloader",
-              payloads:[ { id:"elnino-autoloader", name:"El Nino Autoloader",
-                filename:$filename, url:$url,
-                description:"Offline WebKit autoloader installer for PS5 14.00-14.42.",
-                version:$version, last_update:$last_update, category:"Autoloader",
-                checksum:$checksum, author:"eymenhuda",
-                details_url:"https://raw.githubusercontent.com/eymenhuda/elnino-autoloader/main/README.md",
-                source:$source } ] }' > repo.json
           if [ -n "$(git status --porcelain repo.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add repo.json
-            git commit -m "Sync repo.json to $tag"
+            git commit -m "Sync repo.json (latest upstream releases)"
             git push
           else
             echo "repo.json already up to date"
