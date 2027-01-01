@@ -15,7 +15,8 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       UPSTREAM: eymenhuda/elnino-autoloader
     steps:
-      - name: Generate repo.json from upstream latest release
+      - uses: actions/checkout@v4
+      - name: Rebuild and commit repo.json from upstream latest release
         run: |
           set -euo pipefail
           rel=$(gh api "repos/$UPSTREAM/releases/latest")
@@ -26,6 +27,7 @@ jobs:
           [ "$asset_url" != "null" ] || { echo "no .elf asset in upstream latest"; exit 1; }
           curl -sSL -o payload.elf "$asset_url"
           sum=$(sha256sum payload.elf | cut -d' ' -f1)
+          rm -f payload.elf
           jq -n --arg filename "$asset_name" --arg url "$asset_url" \
                 --arg version "$tag" --arg last_update "$published" \
                 --arg checksum "$sum" --arg source "https://github.com/$UPSTREAM/releases" '
@@ -37,14 +39,12 @@ jobs:
                 checksum:$checksum, author:"eymenhuda",
                 details_url:"https://raw.githubusercontent.com/eymenhuda/elnino-autoloader/main/README.md",
                 source:$source } ] }' > repo.json
-          cat repo.json
-      - name: Publish repo.json as the latest release asset
-        run: |
-          set -euo pipefail
-          if gh release view repo >/dev/null 2>&1; then
-            gh release upload repo repo.json --clobber
+          if [ -n "$(git status --porcelain repo.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add repo.json
+            git commit -m "Sync repo.json to $tag"
+            git push
           else
-            gh release create repo repo.json --title "Payload repo" \
-              --notes "Auto-generated repo.json for Payload Manager (synced from $UPSTREAM)." --latest
+            echo "repo.json already up to date"
           fi
-          gh release edit repo --latest
