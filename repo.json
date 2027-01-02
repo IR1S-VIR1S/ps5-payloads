@@ -3,7 +3,7 @@
   "payloads": [
     {
       "id": "elnino-autoloader",
-      "name": "El Nino Autoloader",
+      "name": "El Nino Autoloader (eymenhuda)",
       "filename": "eymenhuda-elninoautoloader.elf",
       "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.8/eymenhuda-elninoautoloader.elf",
       "description": "Offline WebKit autoloader installer for PS5 14.00-14.42.",
@@ -18,7 +18,7 @@
     },
     {
       "id": "garlic-savemgr",
-      "name": "Garlic Save Manager",
+      "name": "Garlic Save Manager (earthonion)",
       "filename": "garlic-savemgr.elf",
       "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.24/garlic-savemgr.elf",
       "description": "PS5 save data manager.",
@@ -33,7 +33,7 @@
     },
     {
       "id": "kstuff-ng-14xx",
-      "name": "kstuff-ng (14.xx)",
+      "name": "kstuff-ng 14.xx (Fenix46)",
       "filename": "kstuff.elf",
       "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf",
       "description": "kstuff-ng build for PS5 14.xx firmware.",
@@ -48,7 +48,7 @@
     },
     {
       "id": "ps5-fg-ng",
-      "name": "PS5 FG-NG",
+      "name": "PS5 FG-NG (Swordpdf)",
       "filename": "ps5-fg-ng-1.0.2.elf",
       "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.2/ps5-fg-ng-1.0.2.elf",
       "description": "PS5 fg-ng payload (standard build).",
@@ -63,7 +63,7 @@
     },
     {
       "id": "ps5-account-activator",
-      "name": "PS5 Account Activator (AIO)",
+      "name": "PS5 Account Activator AIO (Epinorr)",
       "filename": "AIO-Activator_v2.3.0.elf",
       "url": "https://github.com/Epinorr/ps5-account-activator/releases/download/v2.3.0/AIO-Activator_v2.3.0.elf",
       "description": "All-in-one PS5 account activator.",
@@ -78,7 +78,7 @@
     },
     {
       "id": "kstuff-ng-p2k",
-      "name": "kstuff-ng-p2k",
+      "name": "kstuff-ng-p2k (Pharaoh2k)",
       "filename": "kstuff-ng-p2k-1.06.5.elf",
       "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.5/kstuff-ng-p2k-1.06.5.elf",
       "description": "Unified PS5 1.00-14.42 kstuff-ng-p2k build.",
@@ -93,7 +93,7 @@
     },
     {
       "id": "flan-saves",
-      "name": "Flan Saves",
+      "name": "Flan Saves (0xFlan)",
       "filename": "flan-saves.elf",
       "url": "https://github.com/0xFlan/flan-saves/releases/download/v1.7.2/flan-saves.elf",
       "description": "PS5 save data tool.",
@@ -108,7 +108,7 @@
     },
     {
       "id": "aniketos-hen",
-      "name": "AniketosHEN",
+      "name": "AniketosHEN (xS3Cx)",
       "filename": "AniketosHEN.elf",
       "url": "https://github.com/xS3Cx/AniketosHEN/releases/download/v0.04w/AniketosHEN.elf",
       "description": "Homebrew enabler (HEN) for PS5.",
@@ -123,7 +123,7 @@
     },
     {
       "id": "ps5-payload-manager",
-      "name": "PS5 Payload Manager",
+      "name": "PS5 Payload Manager (itsPLK)",
       "filename": "pldmgr_v0.6.7.elf",
       "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.7/pldmgr_v0.6.7.elf",
       "description": "Web dashboard for managing and autoloading payloads.",
@@ -138,7 +138,7 @@
     },
     {
       "id": "orbit-store",
-      "name": "Orbit Store",
+      "name": "Orbit Store (saawant12)",
       "filename": "orbit_store.elf",
       "url": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf",
       "description": "PS5 game download store.",
@@ -153,7 +153,7 @@
     },
     {
       "id": "np-fake-signin",
-      "name": "NP Fake Sign-in",
+      "name": "NP Fake Sign-in (earthonion)",
       "filename": "np-fake-signin-ps5.elf",
       "url": "https://github.com/earthonion/np-fake-signin/releases/download/v1.5/np-fake-signin-ps5.elf",
       "description": "Fakes local PSN sign-in for the active PS5 user.",
@@ -168,7 +168,7 @@
     },
     {
       "id": "nexhen",
-      "name": "nexHEN",
+      "name": "nexHEN (ItsJokerZz)",
       "filename": "nexHEN-PS5.elf",
       "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v2.00/nexHEN-PS5.elf",
       "description": "Homebrew enabler (HEN) for PS5.",
