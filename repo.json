@@ -34,7 +34,7 @@
     {
       "id": "kstuff-ng-14xx",
       "name": "ElkerninoStuff (Fenix46)",
-      "filename": "kstuff.elf",
+      "filename": "elkerninostuff.elf",
       "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf",
       "description": "kstuff-ng build for PS5 14.xx firmware.",
       "version": "v0.2.0",
