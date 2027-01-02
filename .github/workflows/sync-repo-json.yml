@@ -1,6 +1,12 @@
 name: Sync PS5 payloads repo.json
 on:
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - 'sources.json'
+      - 'scripts/**'
+      - '.github/workflows/sync-repo-json.yml'
   schedule:
     - cron: '17 */6 * * *'
 permissions:

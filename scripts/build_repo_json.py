@@ -27,13 +27,13 @@ def api(path):
 
 
 def latest_release(repo):
-    try:
-        return api("/repos/%s/releases/latest" % repo)
-    except Exception:
-        rels = [r for r in api("/repos/%s/releases" % repo) if not r.get("draft")]
-        if not rels:
-            raise RuntimeError("no releases")
+    # Newest non-draft release, including prereleases (many PS5 homebrew repos
+    # ship their current build as a prerelease, which /releases/latest skips).
+    rels = [r for r in api("/repos/%s/releases?per_page=30" % repo) if not r.get("draft")]
+    if rels:
+        rels.sort(key=lambda r: r.get("published_at") or r.get("created_at") or "", reverse=True)
         return rels[0]
+    return api("/repos/%s/releases/latest" % repo)
 
 
 def pick_asset(assets, regex):
