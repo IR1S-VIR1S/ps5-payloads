@@ -90,5 +90,14 @@
     "description": "Fakes local PSN sign-in for the active PS5 user.",
     "author": "earthonion",
     "asset_regex": "^np-fake-signin-ps5.*\\.elf$"
+  },
+  {
+    "id": "nexhen",
+    "name": "nexHEN",
+    "repo": "ItsJokerZz/nexHEN",
+    "category": "HEN",
+    "description": "Homebrew enabler (HEN) for PS5.",
+    "author": "ItsJokerZz",
+    "asset_regex": "^nexHEN-PS5\\.elf$"
   }
 ]
