@@ -46,13 +46,13 @@
     {
       "id": "ps5-fg-ng",
       "name": "PS5 FG-NG",
-      "filename": "ps5-fg-ng-1.0.1.elf",
-      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
+      "filename": "ps5-fg-ng-1.0.2.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.2/ps5-fg-ng-1.0.2.elf",
       "description": "PS5 fg-ng payload (standard build).",
-      "version": "v1.0.1",
-      "last_update": "2026-12-31",
+      "version": "v1.0.2",
+      "last_update": "2027-01-02",
       "category": "Payload",
-      "checksum": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22",
+      "checksum": "1fb5ae5dac82777bfd4d4514d216dad17026e6695a8d47f63412e0585f089f84",
       "author": "Swordpdf",
       "details_url": "https://github.com/Swordpdf/ps5-fgng",
       "source": "https://github.com/Swordpdf/ps5-fgng/releases"
