@@ -1,7 +1,7 @@
 [
   {
     "id": "elnino-autoloader",
-    "name": "El Nino Autoloader",
+    "name": "El Nino Autoloader (eymenhuda)",
     "repo": "eymenhuda/elnino-autoloader",
     "category": "Autoloader",
     "description": "Offline WebKit autoloader installer for PS5 14.00-14.42.",
@@ -9,7 +9,7 @@
   },
   {
     "id": "garlic-savemgr",
-    "name": "Garlic Save Manager",
+    "name": "Garlic Save Manager (earthonion)",
     "repo": "earthonion/garlic-savemgr",
     "category": "Save Manager",
     "description": "PS5 save data manager.",
@@ -17,7 +17,7 @@
   },
   {
     "id": "kstuff-ng-14xx",
-    "name": "kstuff-ng (14.xx)",
+    "name": "kstuff-ng 14.xx (Fenix46)",
     "repo": "Fenix46/kstuff-ng-14.xx",
     "category": "Kernel Patch",
     "description": "kstuff-ng build for PS5 14.xx firmware.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "ps5-fg-ng",
-    "name": "PS5 FG-NG",
+    "name": "PS5 FG-NG (Swordpdf)",
     "repo": "Swordpdf/ps5-fgng",
     "category": "Payload",
     "description": "PS5 fg-ng payload (standard build).",
@@ -34,7 +34,7 @@
   },
   {
     "id": "ps5-account-activator",
-    "name": "PS5 Account Activator (AIO)",
+    "name": "PS5 Account Activator AIO (Epinorr)",
     "repo": "Epinorr/ps5-account-activator",
     "category": "Activator",
     "description": "All-in-one PS5 account activator.",
@@ -42,7 +42,7 @@
   },
   {
     "id": "kstuff-ng-p2k",
-    "name": "kstuff-ng-p2k",
+    "name": "kstuff-ng-p2k (Pharaoh2k)",
     "repo": "Pharaoh2k/kstuff-ng-p2k",
     "category": "Kernel Exploit",
     "description": "Unified PS5 1.00-14.42 kstuff-ng-p2k build.",
@@ -50,7 +50,7 @@
   },
   {
     "id": "flan-saves",
-    "name": "Flan Saves",
+    "name": "Flan Saves (0xFlan)",
     "repo": "0xFlan/flan-saves",
     "category": "Save Manager",
     "description": "PS5 save data tool.",
@@ -58,7 +58,7 @@
   },
   {
     "id": "aniketos-hen",
-    "name": "AniketosHEN",
+    "name": "AniketosHEN (xS3Cx)",
     "repo": "xS3Cx/AniketosHEN",
     "category": "HEN",
     "description": "Homebrew enabler (HEN) for PS5.",
@@ -66,7 +66,7 @@
   },
   {
     "id": "ps5-payload-manager",
-    "name": "PS5 Payload Manager",
+    "name": "PS5 Payload Manager (itsPLK)",
     "repo": "itsPLK/ps5-payload-manager",
     "category": "Utility",
     "description": "Web dashboard for managing and autoloading payloads.",
@@ -75,7 +75,7 @@
   },
   {
     "id": "orbit-store",
-    "name": "Orbit Store",
+    "name": "Orbit Store (saawant12)",
     "repo": "saawant12/orbit-store-ps5",
     "category": "Store",
     "description": "PS5 game download store.",
@@ -84,7 +84,7 @@
   },
   {
     "id": "np-fake-signin",
-    "name": "NP Fake Sign-in",
+    "name": "NP Fake Sign-in (earthonion)",
     "repo": "earthonion/np-fake-signin",
     "category": "Activator",
     "description": "Fakes local PSN sign-in for the active PS5 user.",
@@ -93,7 +93,7 @@
   },
   {
     "id": "nexhen",
-    "name": "nexHEN",
+    "name": "nexHEN (ItsJokerZz)",
     "repo": "ItsJokerZz/nexHEN",
     "category": "HEN",
     "description": "Homebrew enabler (HEN) for PS5.",
