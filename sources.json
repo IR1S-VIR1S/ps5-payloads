@@ -21,7 +21,8 @@
     "repo": "Fenix46/kstuff-ng-14.xx",
     "category": "Kernel Patch",
     "description": "kstuff-ng build for PS5 14.xx firmware.",
-    "author": "Fenix46"
+    "author": "Fenix46",
+    "filename": "elkerninostuff.elf"
   },
   {
     "id": "ps5-fg-ng",

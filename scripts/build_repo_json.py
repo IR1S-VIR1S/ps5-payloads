@@ -70,7 +70,7 @@ def build_entry(s, rel, existing, suffix, label, channel):
     return {
         "id": sid,
         "name": s["name"] + label,
-        "filename": asset["name"],
+        "filename": s.get("filename") or asset["name"],
         "url": asset["browser_download_url"],
         "description": s.get("description", ""),
         "version": tag,
