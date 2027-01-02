@@ -180,6 +180,21 @@
       "author": "ItsJokerZz",
       "details_url": "https://github.com/ItsJokerZz/nexHEN",
       "source": "https://github.com/ItsJokerZz/nexHEN/releases"
+    },
+    {
+      "id": "kstuff-ng-echostretch",
+      "name": "kstuff-ng (EchoStretch)",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.07/kstuff.elf",
+      "description": "kstuff-ng kernel patch payload for PS5.",
+      "version": "v1.07",
+      "last_update": "2027-01-02",
+      "category": "Kernel Patch",
+      "channel": "stable",
+      "checksum": "3b74121ed706cb3181c1ff5c0c4b2951016aa89f943f676c5e87a91bcacebe43",
+      "author": "EchoStretch",
+      "details_url": "https://github.com/EchoStretch/kstuff-ng",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases"
     }
   ]
 }
