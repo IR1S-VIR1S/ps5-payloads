@@ -81,5 +81,14 @@
     "description": "PS5 game download store.",
     "author": "saawant12",
     "asset_regex": "^orbit_store\\.elf$"
+  },
+  {
+    "id": "np-fake-signin",
+    "name": "NP Fake Sign-in",
+    "repo": "earthonion/np-fake-signin",
+    "category": "Activator",
+    "description": "Fakes local PSN sign-in for the active PS5 user.",
+    "author": "earthonion",
+    "asset_regex": "^np-fake-signin-ps5.*\\.elf$"
   }
 ]
