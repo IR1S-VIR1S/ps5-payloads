@@ -99,5 +99,13 @@
     "description": "Homebrew enabler (HEN) for PS5.",
     "author": "ItsJokerZz",
     "asset_regex": "^nexHEN-PS5\\.elf$"
+  },
+  {
+    "id": "kstuff-ng-echostretch",
+    "name": "kstuff-ng (EchoStretch)",
+    "repo": "EchoStretch/kstuff-ng",
+    "category": "Kernel Patch",
+    "description": "kstuff-ng kernel patch payload for PS5.",
+    "author": "EchoStretch"
   }
 ]
