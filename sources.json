@@ -90,5 +90,14 @@
     "description": "Fakes local PSN sign-in for the active PS5 user.",
     "author": "earthonion",
     "asset_regex": "^np-fake-signin-ps5.*\\.elf$"
+  },
+  {
+    "id": "psstats-connect",
+    "name": "PSStats Connect",
+    "repo": "chongchonghaoman/psstats",
+    "category": "Utility",
+    "description": "See PS5 playtime and locked trophies on a phone. Offline sessions sync later with a PSStats account.",
+    "author": "chongchonghaoman",
+    "asset_regex": "^psstats-connect\\.elf$"
   }
 ]
