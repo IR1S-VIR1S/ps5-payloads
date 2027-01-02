@@ -19,12 +19,12 @@
       "id": "garlic-savemgr",
       "name": "Garlic Save Manager",
       "filename": "garlic-savemgr.elf",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.22/garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.24/garlic-savemgr.elf",
       "description": "PS5 save data manager.",
-      "version": "v2.0.22",
-      "last_update": "2027-01-01",
+      "version": "v2.0.24",
+      "last_update": "2027-01-02",
       "category": "Save Manager",
-      "checksum": "17f226d30f02518fcccdd647f06e2773d326a70b9f54688870c5f3bc72af69c8",
+      "checksum": "6a181249d904797ace50d6dc28d01043637118f670309bdaf086242ef8c09b39",
       "author": "earthonion",
       "details_url": "https://github.com/earthonion/garlic-savemgr",
       "source": "https://github.com/earthonion/garlic-savemgr/releases"
@@ -89,12 +89,12 @@
       "id": "flan-saves",
       "name": "Flan Saves",
       "filename": "flan-saves.elf",
-      "url": "https://github.com/0xFlan/flan-saves/releases/download/v1.7.1/flan-saves.elf",
+      "url": "https://github.com/0xFlan/flan-saves/releases/download/v1.7.2/flan-saves.elf",
       "description": "PS5 save data tool.",
-      "version": "v1.7.1",
-      "last_update": "2026-12-31",
+      "version": "v1.7.2",
+      "last_update": "2027-01-01",
       "category": "Save Manager",
-      "checksum": "436a1c8ec025ff66668fc2512f8cff5142eca97933bb2aa6a147fc7975c9229e",
+      "checksum": "62a4ef84aa9fab52415935a34e200ef5cbd2283b30ea71ca97baa902cd7974c6",
       "author": "0xFlan",
       "details_url": "https://github.com/0xFlan/flan-saves",
       "source": "https://github.com/0xFlan/flan-saves/releases"
@@ -140,6 +140,20 @@
       "author": "saawant12",
       "details_url": "https://github.com/saawant12/orbit-store-ps5",
       "source": "https://github.com/saawant12/orbit-store-ps5/releases"
+    },
+    {
+      "id": "np-fake-signin",
+      "name": "NP Fake Sign-in",
+      "filename": "np-fake-signin-ps5.elf",
+      "url": "https://github.com/earthonion/np-fake-signin/releases/download/v1.5/np-fake-signin-ps5.elf",
+      "description": "Fakes local PSN sign-in for the active PS5 user.",
+      "version": "v1.5",
+      "last_update": "2026-12-25",
+      "category": "Activator",
+      "checksum": "6033b233b5b8441f4a4271b20333e58251f8c58d8dc4fd4ec557cfc9ce0ba15b",
+      "author": "earthonion",
+      "details_url": "https://github.com/earthonion/np-fake-signin",
+      "source": "https://github.com/earthonion/np-fake-signin/releases"
     }
   ]
 }
